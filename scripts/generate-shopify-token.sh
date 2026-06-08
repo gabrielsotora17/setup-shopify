@@ -20,7 +20,7 @@ done
 
 if [ -z "$ENV_FILE" ]; then
   echo "âŒ No se encontrÃ³ .env en el directorio actual ni en directorios padre."
-  echo "   Crea un .env desde la plantilla: cp setup-cod-stack/assets/env.template .env"
+  echo "   Crea un .env desde la plantilla: cp setup-shopify/assets/env.template .env"
   exit 1
 fi
 
